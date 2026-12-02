@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+.vscode/
+.idea/
+*.o
+*.mp4
+*.mkv
+*.ts
+*.wav
+compile_commands.json
