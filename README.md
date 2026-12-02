@@ -23,6 +23,7 @@ Material de estudo para a P2: resumos de teoria com questões resolvidas e exemp
 | [`pratica/src/`](pratica/src) | Os exemplos (`01` a `11`), um conceito por arquivo |
 | [`pratica/receitas.md`](pratica/receitas.md) | Adaptações prontas: trocar fonte/codec, efeitos, teclado, áudio+vídeo, multicast, gravação, RTCP, perdas, armadilhas |
 | [`pratica/referencia-api.md`](pratica/referencia-api.md) | Cola da API C do GStreamer |
+| [`simulado/`](simulado/README.md) | **Simulado da prática**: 5 questões no formato da prova, com [soluções testadas e comentadas](simulado/solucoes/README.md) |
 
 ## Os exemplos e a relação com a aula
 
@@ -59,7 +60,8 @@ Em 2026-12-02, num container Fedora 44 com GStreamer 1.28.9 e GTK 4.22.5:
 
 - os 11 exemplos compilam sem avisos (`-Wall -Wextra`);
 - os 11 testes do `scripts/testar-exemplos.sh` passam: pares de áudio L16, Opus e PCMU; vídeo RTP e MPEG-TS; `tee` gerando um MP4 válido; perda simulada detectada; GUI GTK4 recebendo vídeo (Xvfb);
-- os pipelines marcados com ✔ em [`receitas.md`](pratica/receitas.md) foram executados.
+- os pipelines marcados com ✔ em [`receitas.md`](pratica/receitas.md) foram executados;
+- as 6 soluções do simulado compilam sem avisos e os 8 testes do `simulado/testar-simulado.sh` passam.
 
 Áudio e vídeo foram conferidos por contadores e logs, não ouvidos nem vistos. Não houve teste entre duas máquinas reais nem com webcam.
 
